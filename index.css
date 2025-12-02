@@ -1,0 +1,308 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+}
+
+body h1 {
+  font-size: 40px;
+
+
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: lightpink;
+  height: 10vh;
+  width: 100vw;
+  padding: 0 60px;
+  position: fixed;
+  right: 0;
+  left: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.welcom {
+  display: flex;
+  justify-content: center;
+}
+
+.gym {
+  display: flex;
+}
+
+#nav {
+  display: flex;
+  gap: 30px;
+}
+
+#home {
+  background-image: url("https://marketplace.canva.com/EAGnYt64Sg8/1/0/1280w/canva-elegant-minimalist-background-gold-and-beige-instagram-post-6Xkt_lbGKbE.jpg");
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 40px;
+  padding-top: 200px;
+  padding: right 100px;
+}
+
+#welpage {
+  margin-bottom: 260px;
+  padding: 60px;
+  height: 55vh;
+  width: 30vw;
+  margin-left: 100px;
+
+}
+
+#img1 img {
+  border: 2px solid black;
+  border-radius: 50%;
+  display: flex;
+  margin-left: 220px;
+  width: 27vw;
+  height: 53vh;
+}
+
+h2 {
+  font-size: 25px;
+}
+
+h4 {
+  font-size: 20px;
+}
+
+#about {
+  background-color: rgb(152, 152, 204);
+  padding: 50px;
+  padding-top: 90px;
+  margin-top: -90px;
+
+}
+
+#aboutmain {
+  display: flex;
+  margin-top: 30px;
+ 
+
+
+}
+
+#text {
+  margin-left: 80px;
+  font-size: 20px;
+
+}
+
+#img2 img {
+  border-radius: 2%;
+  border: 3px solid purple;
+  margin-left: 120px;
+  height: 60vh;
+  width: 30vw;
+}
+
+#education {
+  background-color: cadetblue;
+  display: flex;
+  flex-direction: column;
+  height: 150vh;
+  margin: auto;
+  padding: 80px;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+
+}
+
+#img3 {
+  display: flex;
+  margin-top: 20px;
+}
+
+.school {
+  display: flex;
+  flex-direction: column;
+  padding: 60px;
+
+}
+
+.book {
+  display: flex;
+
+}
+
+.college {
+  display: flex;
+  margin-top: 60px;
+  margin-right: 140px;
+
+}
+
+#img4 img {
+  height: 50vh;
+  width: 39vw;
+  margin-bottom: 200px;
+
+}
+
+.pen {
+  margin-left: 40px;
+  padding: 80px;
+}
+
+#skills {
+  background-color: lightgrey;
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  flex-direction: column;
+  /* margin-bottom: 0px; */
+  padding: 20px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+
+
+}
+
+#skills1 {
+  margin-top: 80px;
+}
+
+.image {
+  display: flex;
+  padding-left: 50px;
+  flex-direction: column;
+}
+
+.image p {
+  padding-left: 5px;
+}
+
+.inner-box,
+.inner-box1,
+.inner-box2,
+.inner-box3,
+.inner-box4 {
+  background-color: rgb(90, 90, 215);
+  padding: 20px;
+  border-radius: 10px;
+  border: 3px solid white;
+  height: 250px;
+  width: 170px;
+}
+
+h1 {
+  text-align: center;
+  color: blue;
+  margin-bottom: 40px;
+}
+
+p {
+  padding-left: 80px;
+  margin-top: 30px;
+}
+
+.om {
+  display: flex;
+  height: 55vh;
+  width: 80vw;
+  background-color: rgb(24, 24, 158);
+  align-items: center;
+  padding-right: 100px;
+  justify-content: space-around;
+  border: 3px solid black;
+}
+
+#cannection {
+ background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20220423/pngtree-cyan-background-high-quality-wallpaper-victor-blue-yellow-free-image_1074104.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+display: flex;
+flex-direction: column;
+height: 100vh;
+font-size: 20px;
+}
+
+.phone {
+  padding-right: 200px;
+  margin-right: 100px;
+  height: 20vh;
+  padding-top: 80px;
+
+}
+
+#contact {
+  display: flex;
+  justify-content: space-around;
+  height: 65vh;
+  font-size: 20px;
+  padding-top: px;
+}
+
+.conteect {
+  height: 60vh;
+  width: 30vw;
+  border-radius: 10px;
+}
+
+.conteect p {
+  padding-left: 10px;
+}
+
+.form-contennir {
+  display: flex;
+  border: 3px solid black;
+  height: 60vh;
+  width: 30vw;
+  border-radius: 10px;
+  padding-left: 150px;
+
+
+}
+span {
+  font-size: 20px;
+  font-weight: normal;
+}
+
+button {
+  width: 100px;
+  background-color: blue;
+  color: white;
+  border: 0px solid blue;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+#thanks {
+  background-color: lightcoral;
+  display: flex;
+  height: 10vh;
+  width: 100vw;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
